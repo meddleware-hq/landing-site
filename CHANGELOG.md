@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.36] - 2026-12-12
+
+- The privacy notice's crypto-payment row says what the service does: payer data is kept while the service runs and never less than six years for the accounts; the transaction itself is public and permanent (FU-0259).
+
 ## [0.0.35] - 2026-12-12
 
 - The head advertises the updates feed in all three forms (RSS, JSON Feed and now Atom).
