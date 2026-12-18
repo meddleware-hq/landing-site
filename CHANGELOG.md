@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.37] - 2026-12-17
+
+### Changed
+- The runtime image moves to static-server 0.1.16 (Go 1.26.12): the 0.1.14 base carried five fixable HIGH stdlib advisories (CVE-2026-97044, -97047, -97048, -97049, -97053).
+
 ## [0.0.36] - 2026-12-12
 
 - The privacy notice's crypto-payment row says what the service does: payer data is kept while the service runs and never less than six years for the accounts; the transaction itself is public and permanent (FU-0259).
