@@ -1,0 +1,15 @@
+# Radicle CI (ci-adapter): the type check, lints, unit tests and build of node-ci.yml. The audit gate, the built-page checks, Lighthouse and the browser tests stay on GitHub Actions.
+version: 1
+jobs:
+  - name: node
+    image: docker.io/library/node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
+    needs_network: mirrors
+    resources: medium
+    run:
+      # npm's cache goes to /tmp (HOME is already there); dependencies come from the lockfile only.
+      - export npm_config_cache=/tmp/npm DO_NOT_TRACK=1
+      - npm ci --ignore-scripts
+      - npm run type-check
+      - npm run lint:js
+      - npm test
+      - npm run build
