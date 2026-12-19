@@ -50,7 +50,7 @@ export const ROLES: RoleGuideRole[] = [
         // The lean self-hosting guide on the developer site, and the source.
     links: [
       { text: 'Self-hosting guide ↗', href: 'https://meddleware.dev/platform/self-hosting' },
-      { text: 'Source code ↗', href: 'https://github.com/meddleware-org' },
+      { text: 'Source code ↗', href: 'https://github.com/meddleware-hq' },
     ],
   },
 ]

@@ -54,7 +54,7 @@ Meddleware is the trading name of Meddleware Ltd, a company registered in Englan
 
 - [User documentation (llms.txt)](https://docs.meddleware.co.uk/llms.txt)
 - [Developer documentation (llms.txt)](https://meddleware.dev/llms.txt)
-- [Source code](https://github.com/meddleware-org)
+- [Source code](https://github.com/meddleware-hq)
 
 ## Legal
 

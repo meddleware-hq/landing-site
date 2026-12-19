@@ -5,7 +5,7 @@ The corporate landing page at [`meddleware.co.uk`](https://meddleware.co.uk), an
 subdomains. It has no wallet, no blockchain SDK and no accounting logic, by design.
 
 - **Stack:** Vue 3, Vite, `@meddleware/design-tokens`, `@meddleware/ui`.
-- **Image:** `quay.io/meddleware-org/landing-site`, built on `quay.io/meddleware-org/static-server` (see `Dockerfile`; the CSP is a build argument).
+- **Image:** `quay.io/meddleware/landing-site`, built on `quay.io/meddleware/static-server` (see `Dockerfile`; the CSP is a build argument).
 - **Context for contributors and agents:** [CLAUDE.md](CLAUDE.md); the security review is `docs/audit/landing-site-audit.md`.
 - **Licence:** BSD Zero Clause ([0BSD](LICENSE)).
 

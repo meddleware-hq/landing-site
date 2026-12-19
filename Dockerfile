@@ -28,7 +28,7 @@ RUN npx mw-check-csp-inline "${CSP}" dist
 
 # ── runtime stage ─────────────────────────────────────────────────────────────
 # static-server is a minimal Go binary image — no shell, no package manager.
-# See https://github.com/meddleware-org/static-server for configuration details.
+# See https://github.com/meddleware-hq/static-server for configuration details.
 
 FROM quay.io/meddleware-org/static-server:0.1.16@sha256:c602355de6599f825a00a80a416202596d864699199c8a56d99b1e1235a31bc5
 ARG CSP
