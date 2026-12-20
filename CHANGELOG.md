@@ -5,7 +5,11 @@ All notable changes to landing are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.0.39] - 2026-12-20
+
+### Changed
+
+- Platform packages moved to their latest releases (`@meddleware/design-tokens` 0.1.19, `@meddleware/ui` 0.1.52, `@meddleware/web-utils` 0.0.10, `@meddleware/access-gate-client` 0.0.20, `@meddleware/frontend-config` 0.0.24, `@meddleware/sealed-storage-client` 0.0.33).
 
 ## [0.0.38] - 2026-12-19
 

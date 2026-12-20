@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/landing-site",
-  "version": "0.0.38",
+  "version": "0.0.39",
   "private": true,
   "type": "module",
   "scripts": {
@@ -26,16 +26,16 @@
     "check:llms": "node scripts/gen-llms.mjs --check"
   },
   "dependencies": {
-    "@meddleware/design-tokens": "^0.1.18",
-    "@meddleware/ui": "^0.1.51",
-    "@meddleware/web-utils": "^0.0.9",
+    "@meddleware/design-tokens": "^0.1.19",
+    "@meddleware/ui": "^0.1.52",
+    "@meddleware/web-utils": "^0.0.10",
     "vue": "^3.5.46"
   },
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
-    "@meddleware/access-gate-client": "^0.0.19",
-    "@meddleware/frontend-config": "^0.0.23",
-    "@meddleware/sealed-storage-client": "^0.0.32",
+    "@meddleware/access-gate-client": "^0.0.20",
+    "@meddleware/frontend-config": "^0.0.24",
+    "@meddleware/sealed-storage-client": "^0.0.33",
     "@playwright/test": "~1.66.0",
     "@types/node": "~26.6.5",
     "@vitejs/plugin-vue": "^6.1.0",
