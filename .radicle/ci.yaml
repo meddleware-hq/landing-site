@@ -2,12 +2,15 @@
 version: 1
 jobs:
   - name: node
+    # Node 26, as node-ci.yml uses, pinned by digest so a job runs the image that was reviewed.
     image: docker.io/library/node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
+    # Egress to the package mirrors only (ci-adapter README): npm ci needs the registry and nothing else.
     needs_network: mirrors
     resources: medium
     run:
       # npm's cache goes to /tmp (HOME is already there); dependencies come from the lockfile only.
       - export npm_config_cache=/tmp/npm DO_NOT_TRACK=1
+      # No dependency's install script runs inside the job; the steps below are node-ci.yml's, in its order (a subset).
       - npm ci --ignore-scripts
       - npm run type-check
       - npm run lint:js
