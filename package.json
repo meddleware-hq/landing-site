@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/landing-site",
-  "version": "0.0.40",
+  "version": "0.0.41",
   "private": true,
   "type": "module",
   "scripts": {
@@ -35,7 +35,7 @@
     "@lhci/cli": "^0.17.0",
     "@meddleware/access-gate-client": "^0.0.20",
     "@meddleware/frontend-config": "^0.0.24",
-    "@meddleware/sealed-storage-client": "^0.0.33",
+    "@meddleware/sealed-storage-client": "^0.0.34",
     "@playwright/test": "~1.66.0",
     "@types/node": "~26.6.5",
     "@vitejs/plugin-vue": "^6.1.1",
